@@ -1,7 +1,4 @@
 node_modules
 .next
-vendor
-src/ara
-public/assets
 next-env.d.ts
 *.tsbuildinfo
